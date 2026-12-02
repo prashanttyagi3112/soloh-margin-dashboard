@@ -382,6 +382,14 @@ EXTRA_RECORDS = [
      "w2": round((2950 - 1967) / 40, 4), "ot": 95.00, "stipend": 1967.0, "bill": 98.00, "billAfter": None, "msp": 0.07, "nbo": 0.0,
      "team": "TTT", "recruiter": "Sky (Suryakant)", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
      "note": "Signed Local Assignment Confirmation (SignNow 11/20/2026): $2,950/wk, OT $90 after 40 hrs, 5x8, 11/14/2026-1/9/2027 (dashboard starts 11/15, the day after the 5th extension ends). Split per Prashant 11/23/2026: stipend $1,967/wk + W2 $24.575/hr. OT $95 per Prashant 11/23/2026 (signed form says $90). Bill rate $98, same as before, per Prashant 11/23/2026. No NBO on extensions."},
+    {"row": 1033, "sheet": "Onboarding", "status": "Onboarding", "kind": "Contract",
+     "candidate": "Oneil Brown", "client": "NYC H+H / RightSourcing (Ancillary)",
+     "facilityUnit": "Lincoln Hospital, Bronx NY, Emergency Services - Adult", "facility": "Lincoln Hospital",
+     "unit": "Patient Care Associate - Emergency Room", "req": "Req 37873511",
+     "start": "2026-12-29", "end": "2027-04-03", "shift": "Evenings", "hrsShift": 8.0, "guarHrs": 40.0,
+     "w2": 33.00, "ot": 55.00, "stipend": 0.0, "bill": 40.00, "billAfter": None, "msp": 0.07, "nbo": 0.0,
+     "team": "TTT", "recruiter": "Prashant Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
+     "note": "Signed Soloh Local Assignment Confirmation (SignNow 12/2/2026): $33/hr all W2, OT $55 after 40 hrs, 5x8 3:00 PM-11:30 PM, local (no stipend). Bill $40 and NBO 0 per Prashant 12/2/2026. NYC H+H MSP offer (Ancillary) 12/2/2026. Accepted 12/2/2026."},
 ]
 
 # Projected Invoice tab: months whose TackleHire invoice payment Prashant has confirmed received, e.g. {"2026-01": True}
