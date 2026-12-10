@@ -362,7 +362,7 @@ EXTRA_RECORDS = [
      "candidate": "Joanne Sokora", "client": "NYC H+H / RightSourcing (Ancillary)",
      "facilityUnit": "Coler Memorial Hospital, New York NY, Long Term Care (BSC01 C53/54)", "facility": "Coler Memorial Hospital",
      "unit": "CNA - SNF (Long Term Care)", "req": "Req 37831336 · Eng 37936401",
-     "start": "2026-12-14", "end": "2027-03-13", "shift": "Evenings", "hrsShift": 8.0, "guarHrs": 40.0,
+     "start": "2026-12-15", "end": "2027-03-13", "shift": "Evenings", "hrsShift": 8.0, "guarHrs": 40.0,   # start 12/14 -> 12/15 per Soloh Compliance Board, synced 12/10/2026
      "w2": 33.00, "ot": 56.00, "stipend": 0.0, "bill": 56.65, "billAfter": None, "msp": 0.07, "nbo": 8.0,
      "team": "TTT", "recruiter": "Prashant Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
      "note": "Signed Soloh Local Assignment Confirmation (SignNow 11/20/2026): $33/hr all W2, OT $56 after 40 hrs, 5x8 evenings 3:30 PM-12:00 AM, local (no stipend). Bill $56.65 per Magnit Fill Notification 11/19/2026 (Magnit start 12/8; board and letter start 12/14). NBO 8 per Prashant 11/23/2026. Accepted 11/20/2026."},
@@ -458,6 +458,7 @@ def main():
     CANCELLED_OVERRIDES = {
         "nicole brooks": "Declined after acceptance on 11/4/2026 for personal reasons; Norton cancelled Req 37782350 (Eng 37795817 withdrawn). Per Soloh Compliance Board, synced 11/17/2026.",
         "alex morgan romero": "Contract terminated by Baptist Health effective immediately on 11/24/2026 (Eng 37664628; reason given: falsification of documentation). Assignment had been suspended since 11/16/2026 pending a fit-for-duty evaluation. Per Soloh Compliance Board, synced 12/1/2026.",
+        "oneil brown": "Engagement closed after acceptance: RightSourcing (DJ) said on 12/3/2026 they cannot move ahead because a 365-day cooling period applies to former NYC H+H FTEs returning as temps (his Harlem role ended 2026). Per Soloh Compliance Board, synced 12/10/2026.",
         "anna fofung": "Engagement cancelled after acceptance: Norton MSP (Magnit) sent a Requisition Cancellation Notification for Req 37774276 / Eng 37826425 on 11/18/2026 (no reason given). Per Soloh Compliance Board, synced 11/23/2026.",
     }
     for r in D["records"]:
