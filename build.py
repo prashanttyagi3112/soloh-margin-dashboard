@@ -439,6 +439,14 @@ EXTRA_RECORDS = [
      "w2": 21.25, "ot": 80.00, "stipend": 1967.0, "bill": 102.00, "billAfter": None, "msp": 0.065, "nbo": 0.0,
      "team": "TTT", "recruiter": "Abhinav Chirantan", "oneTime": 0, "bonus": 500.0, "reason": None, "extra": {},
      "note": "Signed Travel Assignment Confirmation (SignNow 11/25/2026): 3x11.5 nights 7 PM-7:30 AM, 34.5 qualifying hrs, $21.25/hr W2, OT and holiday $80, stipend up to $1,967/wk, weekly gross $2,700 (letter also lists a $1,000 extension bonus). Bill $102 per Magnit offer 11/24/2026. OBH MSP 6.5%, NBO 0, $500 candidate bonus deducted per Prashant 12/10/2026."},
+    {"row": 1040, "sheet": "Onboarding", "status": "Onboarding", "kind": "Contract",
+     "candidate": "Kathrina Dizon Ramos", "client": "One Brooklyn Health (BHMC)",
+     "facilityUnit": "Brookdale University Hospital Medical Center, Brooklyn NY, 6111 E/R Nursing (floating within ED)", "facility": "Brookdale University Hospital Medical Center",
+     "unit": "RN Emergency Room", "req": "Req/Eng 37966490",
+     "start": "2027-01-11", "end": "2027-04-10", "shift": "Nights", "hrsShift": 11.5, "guarHrs": 34.5,
+     "w2": 21.00, "ot": 81.00, "stipend": 1967.0, "bill": 102.00, "billAfter": None, "msp": 0.065, "nbo": 0.0,
+     "team": "HST", "recruiter": "Yash Ahlawat", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
+     "note": "Signed Travel Assignment Confirmation (SignNow 12/10/2026): 3x12 nights 7 PM-7:30 AM, $21.00/hr W2, OT $81 after 40 hrs, stipend up to $1,967/wk, weekly gross $2,691.50 (= 34.5 hrs x $21 + $1,967; letter lists 36 qualifying hrs); RTO 3/26-4/3/2027. Bill $102 per BHMC offer 12/9/2026. 34.5 guaranteed hrs per offer-accepted email 12/10. OBH MSP 6.5%, NBO 0. Letter names Prashant Tyagi as recruiter; team HST / recruiter Yash Ahlawat per Prashant on the Compliance Board."},
 ]
 
 # Projected Invoice tab: months whose TackleHire invoice payment Prashant has confirmed received, e.g. {"2026-01": True}
