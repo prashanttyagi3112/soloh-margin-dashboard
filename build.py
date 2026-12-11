@@ -129,6 +129,7 @@ EXTRA_FEES = {
     "NYC H+H / RightSourcing": {"msp": 0.07, "nbo": 16.0, "source": "Provided by Prashant 11/2/2026"},
     "NYC H+H / RightSourcing (Allied)": {"msp": 0.07, "nbo": 8.0, "source": "Provided by Prashant 11/2/2026: 8 NBO hours on the first contract for all Allied roles"},
     "SGHS - Brunswick (BudE)": {"msp": 0.065, "nbo": 0.0, "source": "Provided by Prashant 11/4/2026"},
+    "One Brooklyn Health (BHMC)": {"msp": 0.065, "nbo": 0.0, "source": "Provided by Prashant 12/10/2026"},
     "NYC H+H / RightSourcing (Ancillary)": {"msp": 0.07, "nbo": 8.0, "source": "Provided by Prashant 11/23/2026: 8 NBO hours for the CNA - SNF roles (Joanne Sokora, Marly Alexandre)"},
 }
 EXTRA_RECORDS = [
@@ -430,6 +431,14 @@ EXTRA_RECORDS = [
      "w2": 30.10, "ot": 45.15, "stipend": 1267.0, "bill": 88.00, "billAfter": None, "msp": 0.065, "nbo": 12.0,
      "team": "TTT", "recruiter": "Ananya Sharma", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
      "note": "Signed Travel Assignment Confirmation (SignNow 12/7/2026): 3x12 nights, 36 qualifying hrs, $30.10/hr W2, OT and holiday $45.15, stipend up to $1,267/wk, weekly gross $2,350. Bill $88 per Baptist MSP offer 12/7/2026 (RTO 2/14, 3/27-3/28, 4/6-4/7). Net new Baptist placement offered 12/7/2026, so 6.5% MSP; NBO 12."},
+    {"row": 1039, "sheet": "Onboarding", "status": "Onboarding", "kind": "Contract",
+     "candidate": "Monique Vickerie", "client": "One Brooklyn Health (BHMC)",
+     "facilityUnit": "Brookdale University Hospital Medical Center, Brooklyn NY, 6111 E/R Nursing (floating within ED)", "facility": "Brookdale University Hospital Medical Center",
+     "unit": "RN Emergency Department", "req": "Req 37832523",
+     "start": "2027-01-11", "end": "2027-04-10", "shift": "Nights", "hrsShift": 11.5, "guarHrs": 34.5,
+     "w2": 21.25, "ot": 80.00, "stipend": 1967.0, "bill": 102.00, "billAfter": None, "msp": 0.065, "nbo": 0.0,
+     "team": "TTT", "recruiter": "Abhinav Chirantan", "oneTime": 0, "bonus": 500.0, "reason": None, "extra": {},
+     "note": "Signed Travel Assignment Confirmation (SignNow 11/25/2026): 3x11.5 nights 7 PM-7:30 AM, 34.5 qualifying hrs, $21.25/hr W2, OT and holiday $80, stipend up to $1,967/wk, weekly gross $2,700 (letter also lists a $1,000 extension bonus). Bill $102 per Magnit offer 11/24/2026. OBH MSP 6.5%, NBO 0, $500 candidate bonus deducted per Prashant 12/10/2026."},
 ]
 
 # Projected Invoice tab: months whose TackleHire invoice payment Prashant has confirmed received, e.g. {"2026-01": True}
