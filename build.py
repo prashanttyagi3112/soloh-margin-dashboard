@@ -390,6 +390,22 @@ EXTRA_RECORDS = [
      "w2": 33.00, "ot": 55.00, "stipend": 0.0, "bill": 50.00, "billAfter": None, "msp": 0.07, "nbo": 0.0,
      "team": "TTT", "recruiter": "Prashant Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
      "note": "Signed Soloh Local Assignment Confirmation (SignNow 12/2/2026): $33/hr all W2, OT $55 after 40 hrs, 5x8 3:00 PM-11:30 PM, local (no stipend). Bill $50 per Prashant 12/2/2026 6:43 PM ET (corrected from $40 given at 6:40 PM ET); NBO 0 per Prashant 12/2/2026. NYC H+H MSP offer (Ancillary) 12/2/2026. Accepted 12/2/2026."},
+    {"row": 1034, "sheet": "Onboarding", "status": "Onboarding", "kind": "Contract",
+     "candidate": "Katheryn Finescu", "client": "NYC H+H / RightSourcing",
+     "facilityUnit": "South Brooklyn Health (Coney Island Hospital), Brooklyn NY, Radiology Diagnostic", "facility": "South Brooklyn Health",
+     "unit": "CT Technologist", "req": "Req 37974095 · Eng 38038115",
+     "start": "2027-01-04", "end": "2027-04-10", "shift": "Evenings", "hrsShift": 8.0, "guarHrs": 40.0,
+     "w2": 31.2857, "ot": 85.00, "stipend": 2288.0, "bill": 114.14, "billAfter": None, "msp": 0.07, "nbo": 0.0,
+     "team": "TTT", "recruiter": "Prashant Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
+     "note": "Two pay periods per Prashant 12/10/2026 (signed at these rates): 1/4-2/28/2027 $39.00/hr W2 + $1,967/wk stipend; 3/1-4/10/2027 $21.00/hr W2 + $2,716/wk stipend; OT $85 after 40 hrs; 5x8 4:00 PM-12:00 AM. Dashboard row uses the 14-week weighted averages (W2 $31.29, stipend $2,288/wk), which give the same totals. Offer letter signed 12/10/2026 showed $42 / $24 W2. 40 hrs/wk, bill $114.14, MSP 7%, NBO 0 per Prashant 12/10/2026 (Magnit fill notice 12/10 lists 35 hrs/wk). Accepted 12/10/2026."},
+    {"row": 1035, "sheet": "Onboarding", "status": "Onboarding", "kind": "Contract",
+     "candidate": "Mark O'Connell", "client": "NYC H+H / RightSourcing",
+     "facilityUnit": "South Brooklyn Health (Coney Island Hospital), Brooklyn NY, Radiology Diagnostic", "facility": "South Brooklyn Health",
+     "unit": "CT Technologist", "req": "Req 37974134 · Eng 38037952",
+     "start": "2027-01-04", "end": "2027-04-10", "shift": "Evenings", "hrsShift": 8.0, "guarHrs": 40.0,
+     "w2": 31.2857, "ot": 85.00, "stipend": 2288.0, "bill": 114.14, "billAfter": None, "msp": 0.07, "nbo": 0.0,
+     "team": "TTT", "recruiter": "Prashant Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
+     "note": "Same terms as Katheryn Finescu per Prashant 12/10/2026: 1/4-2/28/2027 $39.00/hr W2 + $1,967/wk stipend; 3/1-4/10/2027 $21.00/hr W2 + $2,716/wk stipend; 40 hrs/wk, bill $114.14, MSP 7%, NBO 0. Dashboard row uses the 14-week weighted averages (W2 $31.29, stipend $2,288/wk), which give the same totals. OT $85 assumed from Katheryn's letter. Dates and 4:00 PM-12:00 AM shift per Soloh Compliance Board (offer letter signed 12/10/2026). Accepted 12/10/2026."},
 ]
 
 # Projected Invoice tab: months whose TackleHire invoice payment Prashant has confirmed received, e.g. {"2026-01": True}
