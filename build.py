@@ -544,6 +544,16 @@ def main():
                 r["weeklyGross"] = r["weeklyTaxable"] + r["stipend"]
                 r["contractGrossPay"] = r["weeklyGross"] * (r.get("weeks") or 0)
             dq.append({"sev": "info", "sheet": r["sheet"], "row": r["row"], "who": r["candidate"], "msg": po["note"]})
+    # Date changes Prashant confirmed for this dashboard (weeks kept the same)
+    DATE_OVERRIDES = {
+        "christina bhandari": {"start": "2026-12-14", "end": "2027-03-13",
+                               "note": "Start moved 11/16/2026 -> 12/14/2026 per Soloh Compliance Board, confirmed by Prashant 12/10/2026; end moved 2/13/2027 -> 3/13/2027 to keep 13 weeks."},
+    }
+    for r in D["records"]:
+        do = DATE_OVERRIDES.get((r.get("candidate") or "").strip().lower())
+        if do and r.get("kind") != "Extension":
+            r["start"], r["end"] = do["start"], do["end"]
+            dq.append({"sev": "info", "sheet": r["sheet"], "row": r["row"], "who": r["candidate"], "msg": do["note"]})
     for r in D["records"]:
         cfo(r, dq)
         if r["status"] != "Cancelled" and r.get("netProfit") is not None and r["netProfit"] < 0:
