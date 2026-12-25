@@ -363,7 +363,7 @@ EXTRA_RECORDS = [
      "candidate": "Joanne Sokora", "client": "NYC H+H / RightSourcing (Ancillary)",
      "facilityUnit": "Coler Memorial Hospital, New York NY, Long Term Care (BSC01 C53/54)", "facility": "Coler Memorial Hospital",
      "unit": "CNA - SNF (Long Term Care)", "req": "Req 37831336 · Eng 37936401",
-     "start": "2026-12-15", "end": "2027-03-13", "shift": "Evenings", "hrsShift": 8.0, "guarHrs": 40.0,   # start 12/14 -> 12/15 per Soloh Compliance Board, synced 12/10/2026
+     "start": "2027-01-04", "end": "2027-04-03", "shift": "Evenings", "hrsShift": 8.0, "guarHrs": 40.0,   # start 12/14 -> 12/15 (board 12/10) -> 1/4/2027 per Prashant (board 12/16); end 3/13 -> 4/3 to keep the same length, synced 12/25/2026
      "w2": 33.00, "ot": 56.00, "stipend": 0.0, "bill": 56.65, "billAfter": None, "msp": 0.07, "nbo": 8.0,
      "team": "TTT", "recruiter": "Prashant Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
      "note": "Signed Soloh Local Assignment Confirmation (SignNow 11/20/2026): $33/hr all W2, OT $56 after 40 hrs, 5x8 evenings 3:30 PM-12:00 AM, local (no stipend). Bill $56.65 per Magnit Fill Notification 11/19/2026 (Magnit start 12/8; board and letter start 12/14). NBO 8 per Prashant 11/23/2026. Accepted 11/20/2026."},
@@ -371,7 +371,7 @@ EXTRA_RECORDS = [
      "candidate": "Marly Alexandre", "client": "NYC H+H / RightSourcing (Ancillary)",
      "facilityUnit": "Coler Memorial Hospital, New York NY", "facility": "Coler Memorial Hospital",
      "unit": "CNA - SNF", "req": "Eng 37953939",
-     "start": "2026-12-15", "end": "2027-03-20", "shift": "Nights", "hrsShift": 8.0, "guarHrs": 40.0,
+     "start": "2026-12-29", "end": "2027-04-03", "shift": "Nights", "hrsShift": 8.0, "guarHrs": 40.0,   # start 12/15 -> 12/29 per Prashant (board 12/16; cleared to start 12/25); end 3/20 -> 4/3 to keep the same length, synced 12/25/2026
      "w2": 40.00, "ot": 60.00, "stipend": 0.0, "bill": 56.65, "billAfter": None, "msp": 0.07, "nbo": 8.0,
      "team": "TTT", "recruiter": "Prashant Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
      "note": "Signed Soloh offer letter (SignNow 11/23/2026): $40/hr all W2, OT/holiday $60 after 40 hrs, 5x8 nights 11:30 PM-8:00 AM, local (no stipend). Bill $56.65, same as Joanne Sokora per Prashant 11/23/2026. Dates per NYC H+H MSP offer 12/15/2026-3/20/2027 (letter says 12/14-3/13). NBO 8 per Prashant. Accepted 11/23/2026."},
@@ -506,6 +506,7 @@ def main():
                         "shannen amy charles": "Started",   # started 11/9/2026 per Prashant
                         "matthew conia": "Started", "tiana mccullom": "Started",   # started per Prashant 11/17/2026
                         "nitashia fryman": "Started",
+                        "christina bhandari": "Started",   # started 12/14/2026 per Soloh Compliance Board, synced 12/25/2026
                         "dawn clarke": "Started", "monica sentman": "Started", "edward fleming": "Started"}   # started 11/30/2026 per Soloh Compliance Board, synced 12/1/2026   # started 11/22/2026 per Soloh Compliance Board, synced 11/23/2026
     for r in D["records"]:
         k = (r.get("candidate") or "").strip().lower()
