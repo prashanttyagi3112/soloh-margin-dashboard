@@ -447,6 +447,22 @@ EXTRA_RECORDS = [
      "w2": 21.00, "ot": 81.00, "stipend": 1967.0, "bill": 102.00, "billAfter": None, "msp": 0.065, "nbo": 0.0,
      "team": "HST", "recruiter": "Yash Ahlawat", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
      "note": "Signed Travel Assignment Confirmation (SignNow 12/10/2026): 3x12 nights 7 PM-7:30 AM, $21.00/hr W2, OT $81 after 40 hrs, stipend up to $1,967/wk, weekly gross $2,691.50 (= 34.5 hrs x $21 + $1,967; letter lists 36 qualifying hrs); RTO 3/26-4/3/2027. Bill $102 per BHMC offer 12/9/2026. 34.5 guaranteed hrs per offer-accepted email 12/10. OBH MSP 6.5%, NBO 0. Letter names Prashant Tyagi as recruiter; team HST / recruiter Yash Ahlawat per Prashant on the Compliance Board."},
+    {"row": 1041, "sheet": "Onboarding", "status": "Onboarding", "kind": "Contract",
+     "candidate": "Verlande Petit-Jean", "client": "Norton Health",
+     "facilityUnit": "Norton Hospital, Louisville KY, 5ACJK*NH", "facility": "Norton Hospital",
+     "unit": "RN Telemetry", "req": "Req 38053203 · Eng 38054145",
+     "start": "2027-01-17", "end": "2027-04-17", "shift": "Nights", "hrsShift": 12.0, "guarHrs": 48.0,
+     "w2": 32.0477, "ot": 90.00, "stipend": 1797.9231, "bill": 100.00, "billAfter": None, "msp": 0.06, "nbo": 0.0,
+     "team": "HST", "recruiter": "Apoorva Singh", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
+     "note": "Signed Extension Acceptance Form (SignNow 12/10/2026), 4x12 nights 6:45 PM-7:15 AM, 48 qualifying hrs, $3,800/wk gross, OT $90 after 40 hrs: 1/17-1/31/2027 $39.90/hr W2 + $1,484/wk stipend; 2/1-4/17/2027 $30.62/hr W2 + $1,855/wk stipend. Dashboard row uses the 13-week weighted averages (W2 $32.05, stipend $1,797.92/wk). RTO 2/2, 2/12-2/26, 3/21-3/31 (not deducted). Bill $100 per Magnit fill notice 12/14/2026 (48 hrs/wk, all billed straight). Continuing on her Norton unit (previously via Trustaff), so NBO 0. Form names Tabish Alam; team HST / recruiter Apoorva Singh per Prashant on the Compliance Board. Norton MSP 6%."},
+    {"row": 1042, "sheet": "Onboarding", "status": "Onboarding", "kind": "Contract",
+     "candidate": "Geoffrey Charles", "client": "NYC H+H / RightSourcing (Allied)",
+     "facilityUnit": "NYC H+H Gotham Health East New York, 2094 Pitkin Avenue, Brooklyn NY, Pharmacy", "facility": "Gotham Health East New York",
+     "unit": "Pharmacy Technician", "req": "Req 38001527 · Eng 38095316",
+     "start": "2027-01-12", "end": "2027-04-17", "shift": "Days", "hrsShift": 7.5, "guarHrs": 37.5,
+     "w2": 35.00, "ot": 55.00, "stipend": 0.0, "bill": 52.00, "billAfter": None, "msp": 0.07, "nbo": 8.0,
+     "team": "TTT", "recruiter": "Prashant Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
+     "note": "Signed NYCHH Local Assignment Confirmation (SignNow 12/22/2026): $35/hr W2, OT and holiday $55 after 40 hrs, 8:30 AM-5:00 PM, local (no stipend); letter says the first 16 hrs are orientation not entered in Magnit. Bill $52 per Magnit fill notice 12/22/2026 (37.5 hrs/wk, 1/12-4/17/2027; letter end date reads 04/7/27). NYCHH Allied MSP 7%, NBO 8 on first contract."},
 ]
 
 # Projected Invoice tab: months whose TackleHire invoice payment Prashant has confirmed received, e.g. {"2026-01": True}
