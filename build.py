@@ -463,6 +463,22 @@ EXTRA_RECORDS = [
      "w2": 35.00, "ot": 55.00, "stipend": 0.0, "bill": 52.00, "billAfter": None, "msp": 0.07, "nbo": 8.0,
      "team": "TTT", "recruiter": "Prashant Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
      "note": "Signed NYCHH Local Assignment Confirmation (SignNow 12/22/2026): $35/hr W2, OT and holiday $55 after 40 hrs, 8:30 AM-5:00 PM, local (no stipend); letter says the first 16 hrs are orientation not entered in Magnit. Bill $52 per Magnit fill notice 12/22/2026 (37.5 hrs/wk, 1/12-4/17/2027; letter end date reads 04/7/27). NYCHH Allied MSP 7%, NBO 8 on first contract."},
+    {"row": 1043, "sheet": "Extensions", "status": "Started", "kind": "Extension",
+     "candidate": "Ana Arias", "client": "Norton Health",
+     "facilityUnit": "Norton Clark, Jeffersonville IN, Tele", "facility": "Norton Clark",
+     "unit": "Telemetry", "req": "Req 37672001 / Eng 37741034 · 1st extension",
+     "start": "2027-01-31", "end": "2027-05-01", "shift": "Days", "hrsShift": 12.0, "guarHrs": 36.0,
+     "w2": 36.00, "ot": 100.00, "stipend": 1267.0, "bill": 95.00, "billAfter": None, "msp": 0.06, "nbo": 0.0,
+     "team": "TTT", "recruiter": "Rashika Varshney", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
+     "note": "Signed Extension Letter (SignNow 12/24/2026): $36.00/hr W2, OT $100 after 40 hrs, stipend up to $1,267/wk, 36 qualifying hrs, weekly gross $2,563/36 hrs; RTO 3/7-3/13/2027. (Letter still shows the old 11/09/2026-01/30/2027 dates.) Extension dates 1/31-5/1/2027 and bill $95 (same) per Norton offer from Camille Hall 12/10/2026, which lists 48 hrs/wk; 36 hrs used per the signed letter. Extended per Prashant 12/26/2026. No NBO on extensions."},
+    {"row": 1044, "sheet": "Extensions", "status": "Started", "kind": "Extension",
+     "candidate": "Tayana Fluellyn", "client": "Baptist Health",
+     "facilityUnit": "Baptist Health Hardin, Elizabethtown KY, ICU", "facility": "Baptist Health Hardin",
+     "unit": "ICU", "req": "Req 37701467 / Eng 37748590 · 1st extension",
+     "start": "2027-01-31", "end": "2027-05-01", "shift": "Days", "hrsShift": 12.0, "guarHrs": 36.0,
+     "w2": 37.75, "ot": 77.00, "stipend": 1267.0, "bill": 90.00, "billAfter": None, "msp": 0.08, "nbo": 0.0,
+     "team": "TTT", "recruiter": "Saket Thakur", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
+     "note": "Signed Travel Assignment Confirmation - Extension (sent by Bhanu 12/17/2026): 1/31-5/1/2027 (13 wks), 3x12 days, 36 guaranteed hrs, $37.75/hr W2 (was $32.00), OT $77 (was $75), stipend up to $1,267/wk, weekly gross $2,626. Bill $90 (same) per Baptist MSP Extension Offer Notice 12/13/2026. Extension of a pre-10/21 placement, so Baptist MSP stays 8%. Extended per Prashant 12/26/2026. No NBO on extensions."},
 ]
 
 # Projected Invoice tab: months whose TackleHire invoice payment Prashant has confirmed received, e.g. {"2026-01": True}
