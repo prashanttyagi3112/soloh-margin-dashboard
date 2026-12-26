@@ -299,7 +299,7 @@ EXTRA_RECORDS = [
      "candidate": "Andrzej D Kurtyko", "client": "MVHS (via HWL)",
      "facilityUnit": "MVHS Wynn Hospital, Utica NY, Intermediate Care (IMCU)", "facility": "MVHS Wynn Hospital",
      "unit": "RN - Intermediate Care", "req": "HWL MVHS Inc.-AN-1757 · 1st extension",
-     "start": "2026-09-07", "end": "2027-01-30", "shift": "Days", "hrsShift": 12.0, "guarHrs": 48.0,   # end 12/7/2026 -> 1/30/2027 per Prashant 12/26/2026 (1/7 entered first, corrected same day)
+     "start": "2026-09-07", "end": "2027-01-07", "shift": "Days", "hrsShift": 12.0, "guarHrs": 48.0,   # end 12/7/2026 -> 1/7/2027 per Prashant 12/26/2026 (confirmed after a brief 1/30 correction)
      "w2": 45.47, "ot": 70.00, "stipend": 1246.0, "bill": 90.69, "billAfter": None, "msp": 0.0, "nbo": 0.0,
      "team": "TTT", "recruiter": "Vibhanshu Tyagi", "oneTime": 0, "bonus": 0.0, "reason": None, "extra": {},
      "note": "Signed IMCU extension: $45.47 W2 (40 hrs) + 8 OT hrs at $70 + up to $1,246/wk stipend ($3,625/wk at 48 hrs). Bill $90.69 per HWL (OT bill only after 48 hrs). End 12/7/2026 per HWL, chosen by Prashant 11/4/2026 (signed form says 1/7/2027)."},
