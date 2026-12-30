@@ -538,7 +538,8 @@ def main():
                         "shannen amy charles": "Started",   # started 11/9/2026 per Prashant
                         "matthew conia": "Started", "tiana mccullom": "Started",   # started per Prashant 11/17/2026
                         "nitashia fryman": "Started",
-                        "christina bhandari": "Started",   # started 12/14/2026 per Soloh Compliance Board, synced 12/25/2026
+                        "christina bhandari": "Started",
+                        "marly alexandre": "Started",   # started 12/29/2026 per Prashant / Soloh Compliance Board, synced 12/30/2026   # started 12/14/2026 per Soloh Compliance Board, synced 12/25/2026
                         "dawn clarke": "Started", "monica sentman": "Started", "edward fleming": "Started"}   # started 11/30/2026 per Soloh Compliance Board, synced 12/1/2026   # started 11/22/2026 per Soloh Compliance Board, synced 11/23/2026
     for r in D["records"]:
         k = (r.get("candidate") or "").strip().lower()
